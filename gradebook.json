@@ -1,0 +1,16 @@
+[
+    {
+        "course_code": "AU004.2",
+        "course_name": "English for General Purposes",
+        "credits": 10,
+        "semester": "Fall 2025",
+        "score": 75
+    },
+    {
+        "course_code": "AU005.2",
+        "course_name": "Introduction to Information Technology",
+        "credits": 20,
+        "semester": "Fall 2025",
+        "score": 85
+    }
+]
